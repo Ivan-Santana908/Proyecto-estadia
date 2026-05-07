@@ -1,0 +1,15 @@
+venv/
+__pycache__/
+.git/
+.env
+.env.*
+*.pyc
+*.pyo
+*.pyd
+.cache/
+models/
+pruba.mp3
+*.mp3
+*.wav
+*.flac
+.DS_Store

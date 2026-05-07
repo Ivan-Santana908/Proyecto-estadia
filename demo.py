@@ -11,6 +11,13 @@ from typing import Optional
 # Agregar ruta al path para importar ivr_system
 sys.path.insert(0, str(Path(__file__).parent))
 
+# Comprobación de versión de Python mínima
+MIN_PYTHON = (3, 10)
+if sys.version_info < MIN_PYTHON:
+    print(f"Este proyecto requiere Python {MIN_PYTHON[0]}.{MIN_PYTHON[1]} o superior.\n" \
+          "Usa Docker o instala una versión compatible: https://www.python.org/downloads/")
+    sys.exit(1)
+
 from ivr_system.core.orchestrator import CallOrchestrator
 from ivr_system.models.schemas import CallReceiveRequest, IntentEnum
 from ivr_system.config import settings
