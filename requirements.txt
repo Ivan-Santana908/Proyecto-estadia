@@ -1,0 +1,43 @@
+# Core Framework
+fastapi==0.104.1
+uvicorn[standard]==0.24.0
+pydantic==2.5.0
+pydantic-settings==2.1.0
+
+# Async & HTTP
+aiohttp==3.9.1
+httpx==0.25.2
+
+# NLP & Text Processing
+spacy==3.7.2
+scikit-learn==1.3.2
+
+# Audio Processing (para futuro uso de Whisper)
+librosa==0.10.0
+scipy==1.11.4
+pydub==0.25.1
+numpy==1.26.2
+sounddevice==0.4.6
+openai-whisper @ git+https://github.com/openai/whisper.git
+
+# TTS (Google Text-to-Speech)
+google-cloud-texttospeech==2.14.1
+
+# Utilities
+python-dotenv==1.0.0
+logging-json==0.6.0
+requests==2.31.0
+
+# Database
+sqlalchemy==2.0.23
+psycopg2-binary==2.9.9  # PostgreSQL
+
+# Caching
+redis==5.0.1
+
+# Testing
+pytest==7.4.3
+pytest-asyncio==0.21.1
+
+# Development
+python-multipart==0.0.6
